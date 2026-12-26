@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.WellDunDun/channeldiff",
+  "title": "ChannelDiff",
+  "description": "Compare agency social scheduler costs, approval seats, and channel cliffs via remote MCP.",
+  "repository": {
+    "url": "https://github.com/WellDunDun/channeldiff",
+    "source": "github"
+  },
+  "websiteUrl": "https://channeldiff.com",
+  "version": "0.1.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://channeldiff.com/mcp"
+    }
+  ]
+}
