@@ -1,8 +1,7 @@
 # ChannelDiff — Agent Skill & Remote MCP Server
 
-[ChannelDiff](https://channeldiff.com) compares 11 social scheduling providers for agencies, including the API-only Zernio. Model repeated networks, approver seats, client workspaces and channel limits in the [calculator](https://channeldiff.com/calculator).
+[ChannelDiff](https://channeldiff.com) compares 11 social scheduling providers for agencies, including the API-only Zernio. Use the [calculator](https://channeldiff.com/calculator) to price channels, editors and approvers for one client. Use the [roster audit](https://channeldiff.com/audit) to model repeated networks and separate workspaces across clients.
 
-- **Browser-local CSV auditor:** https://channeldiff.com/audit
 - **Single-fetch agent reference:** https://channeldiff.com/llms-full.txt
 - **Remote Streamable HTTP MCP endpoint:** `https://channeldiff.com/mcp` (no API key, stateless, zero affiliate links)
 - **Install the Agent Skill:** `npx skills add WellDunDun/channeldiff`
