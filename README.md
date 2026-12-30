@@ -1,11 +1,17 @@
 # ChannelDiff — Agent Skill & Remote MCP Server
 
-Compare agency social media scheduler pricing across **Postiz**, **Buffer**, **Ordinal**, **OmniSocials**, **Zernio** (API-only), **Hootsuite**, and **Sprout Social** — modeling repeated networks, per-client approver seats, client workspace isolation, and channel tier cliffs.
+[ChannelDiff](https://channeldiff.com) compares 11 social scheduling providers for agencies, including the API-only Zernio. Model repeated networks, approver seats, client workspaces and channel limits in the [calculator](https://channeldiff.com/calculator).
 
-- **Website & zero-upload browser CSV auditor:** https://channeldiff.com/audit
+- **Browser-local CSV auditor:** https://channeldiff.com/audit
 - **Single-fetch agent reference:** https://channeldiff.com/llms-full.txt
 - **Remote Streamable HTTP MCP endpoint:** `https://channeldiff.com/mcp` (no API key, stateless, zero affiliate links)
 - **Install the Agent Skill:** `npx skills add WellDunDun/channeldiff`
+
+## Scope & FAQ
+
+**How does ChannelDiff handle a scheduler whose client isolation rules are unverified?**
+
+For rosters with more than one client, ChannelDiff requires verified isolation on each eligible plan. It flags an unverified plan as `Client isolation unknown / verify with vendor`, leaves its price unset and excludes it from the cheapest-plan comparison. If the plan explicitly lacks scoped access, the reason is `No scoped access`. A scheduler can still qualify through another plan that meets all requirements. The isolation check does not apply to a single client.
 
 ## Connect Remote MCP
 
